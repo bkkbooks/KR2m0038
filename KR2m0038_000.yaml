@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2m0038/krp/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 欽定滿洲祭神祭天典禮
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-24 22:52:11.338668'
+  source:
+    repository: kanripo
+    path: KR2m0038/KR2m0038_000.txt
+hash: sha256:7acac41a404580fd621e2dbe1740e1e7c63719ad829867fd1366e717784d43ab

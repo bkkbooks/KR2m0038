@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR2m0038/WYG/v1/juan/10
+seq: 10
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 臣阿桂謹奏所有滿洲祭祀典禮跋語一條前經遵㫖恭擬進呈欽奉諭㫖即行繙出清文欽此隨率同繙書房官員敬謹繙出恭錄呈覽伏候欽定𤼵下時照依清本式様繕寫交武英殿補行刋刻綴於卷四之末為此謹奏乾隆四十五年七月二十三日奉㫖知道了欽此
+  hash: sha256:2ee160e6f93a2ebf48fc5c1088d5512fc852b2f8b0c4e964c9c1cb766cd88e5f
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR2m0038_WYG_010-1a, image: WYG0657/WYG0657-0713c.png}
+metadata:
+  title: 欽定滿洲祭神祭天典禮
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:52:11.338668'
+  juan_title: 奏二
+  source:
+    repository: kanripo
+    path: KR2m0038/KR2m0038_010.txt
+hash: sha256:6aab94a734ff2a0a96a8bfda65d6aa73ad5011bb09aba8231e49e019cf11a3b6

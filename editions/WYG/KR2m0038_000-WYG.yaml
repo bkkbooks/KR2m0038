@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR2m0038/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 欽定滿洲祭神祭天典禮
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-08-24 22:52:11.338668'
+  source:
+    repository: kanripo
+    path: KR2m0038/KR2m0038_000.txt
+hash: sha256:aae64451b691af2469f113ec8419e503fecd81c7a6a4d2078c82964c76b69c45
