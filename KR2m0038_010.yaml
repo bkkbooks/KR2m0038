@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 臣阿桂謹奏所有滿洲祭祀典禮跋語一條前經遵㫖恭擬進呈欽奉諭㫖即行翻出清文欽此隨率同翻書房官員敬謹翻出恭録呈覽伏候欽定發下時照依清本式樣繕寫交武英殿補行刋刻綴於卷四之末為此謹奏乾隆四十五年七月二十三日奉㫖知道了欽此
-  hash: sha256:5d6a3178cc8ccb1faa6fabe293f4a6b77f78f744462ae73d644210bfca13e5bb
+  text: 臣阿桂謹奏所有滿洲祭祀典禮跋語一條前經遵㫖恭擬進呈欽奉諭㫖即行繙出清文欽此隨率同繙書房官員敬謹繙出恭錄呈覽伏候欽定𤼵下時照依清本式様繕寫交武英殿補行刋刻綴於卷四之末為此謹奏乾隆四十五年七月二十三日奉㫖知道了欽此
+  hash: sha256:2ee160e6f93a2ebf48fc5c1088d5512fc852b2f8b0c4e964c9c1cb766cd88e5f
   markers:
   - {type: page-break, offset: 0, content: '', id: KR2m0038_WYG_010-1a, image: WYG0657/WYG0657-0713c.png}
 metadata:
@@ -18,4 +18,4 @@ metadata:
   source:
     repository: kanripo
     path: KR2m0038/KR2m0038_010.txt
-hash: sha256:326034012a4075785f51c9f75e7b5d7e5e2b203efbd00b45d99645f4fd6f93c1
+hash: sha256:a94666b973237a24c835f82b5ea45edc0aef7d82a55f47ab0a4b7ced1055da1e

@@ -29,15 +29,11 @@ markers:
 
       ', id: KR2m0038_krp_010-bkkkrnewl5}
   - {type: line-break, offset: 27, content: '', id: KR2m0038_WYG_010-1a05}
-  - {type: substitution, offset: 31, original: 繙, replacement: 翻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1554}}
-  - {type: substitution, offset: 40, original: 繙, replacement: 翻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1554}}
-  - {type: substitution, offset: 47, original: 繙, replacement: 翻, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-1554}}
   - {type: 'kr:newline', offset: 48, content: '
 
       ', id: KR2m0038_krp_010-bkkkrnewl6}
   - {type: line-break, offset: 48, content: '', id: KR2m0038_WYG_010-1a06}
   - {type: indent, offset: 48, content: 　　, id: KR2m0038_krp_010-bkkind4}
-  - {type: substitution, offset: 50, original: 錄, replacement: 録, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4560}}
   - {type: 'kr:newline', offset: 52, content: '
 
       ', id: KR2m0038_krp_010-bkkkrnewl7}
@@ -46,8 +42,6 @@ markers:
 
       ', id: KR2m0038_krp_010-bkkkrnewl8}
   - {type: line-break, offset: 55, content: '', id: KR2m0038_WYG_010-1a08}
-  - {type: substitution, offset: 57, original: 𤼵, replacement: 發, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3840}}
-  - {type: substitution, offset: 65, original: 様, replacement: 樣, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4467}}
   - {type: 'kr:newline', offset: 69, content: '
 
       ', id: KR2m0038_krp_010-bkkkrnewl9}
@@ -75,4 +69,4 @@ markers:
 
       ', id: KR2m0038_krp_010-bkkkrnewl14}
   back: []
-hash: sha256:89b6078ad3d450ae2d04bfea48178c6295f1c42f365f813f5f5294f7a00d388e
+hash: sha256:4eec9d2823c5adcb8b22f571493496310cfc2166aa10b2f27864d2262dac28ef
