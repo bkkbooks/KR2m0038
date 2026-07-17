@@ -9,6 +9,7 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KR2m0038_WYG_009-1a01}
   - {type: indent, offset: 0, content: 　　　　　　　　　　　　　　　　　　, id: KR2m0038_WYG_009-bkkind1}
   - {type: punctuation, offset: 0, content: (, id: KR2m0038_WYG_009-bkkpn1}
+  - {type: voice, offset: 0, length: 1, name: note, id: n1}
   - {type: punctuation, offset: 1, content: /, id: KR2m0038_WYG_009-bkkpn2}
   - {type: punctuation, offset: 1, content: ), id: KR2m0038_WYG_009-bkkpn3}
   - {type: 'kr:newline', offset: 4, content: '
@@ -22,9 +23,11 @@ markers:
   - {type: line-break, offset: 17, content: '', id: KR2m0038_WYG_009-1a03}
   - {type: indent, offset: 17, content: 　, id: KR2m0038_WYG_009-bkkind3}
   - {type: punctuation, offset: 20, content: (, id: KR2m0038_WYG_009-bkkpn4}
+  - {type: voice, offset: 20, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 21, content: /, id: KR2m0038_WYG_009-bkkpn5}
   - {type: punctuation, offset: 21, content: ), id: KR2m0038_WYG_009-bkkpn6}
   - {type: punctuation, offset: 35, content: (, id: KR2m0038_WYG_009-bkkpn7}
+  - {type: voice, offset: 35, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 36, content: /, id: KR2m0038_WYG_009-bkkpn8}
   - {type: punctuation, offset: 36, content: ), id: KR2m0038_WYG_009-bkkpn9}
   - {type: 'kr:newline', offset: 38, content: '
@@ -62,6 +65,7 @@ markers:
   - {type: line-break, offset: 92, content: '', id: KR2m0038_WYG_009-1b01}
   - {type: indent, offset: 92, content: 　, id: KR2m0038_WYG_009-bkkind9}
   - {type: punctuation, offset: 95, content: (, id: KR2m0038_WYG_009-bkkpn10}
+  - {type: voice, offset: 95, length: 1, name: note, id: n4}
   - {type: punctuation, offset: 96, content: /, id: KR2m0038_WYG_009-bkkpn11}
   - {type: punctuation, offset: 96, content: ), id: KR2m0038_WYG_009-bkkpn12}
   - {type: 'kr:newline', offset: 98, content: '
@@ -158,4 +162,4 @@ markers:
 
       ', id: KR2m0038_WYG_009-bkkkrnewl31}
   back: []
-hash: sha256:8185fbf591f624b9016caceff5d1ead3502e9507345a703b5c27b004378f3dd4
+hash: sha256:87b168b028448c2de188cdcac40651c400d7cdb34d6abe1b0ae47e7809d7c4cb
